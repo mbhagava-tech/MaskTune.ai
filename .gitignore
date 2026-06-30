@@ -1,0 +1,6 @@
+__pycache__/
+venv_masktune/
+downloads/
+output/
+separated/
+.venv/

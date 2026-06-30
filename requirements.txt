@@ -1,0 +1,17 @@
+gradio==4.44.1
+starlette==0.47.3
+uvicorn==0.30.6
+h11==0.14.0
+audiocraft==1.2.0
+yt-dlp
+librosa
+soundfile
+pydub
+torch==2.1.0
+torchaudio==2.1.0
+av>=12
+xformers==0.0.22.post7
+numpy<2
+huggingface-hub<1.0
+transformers==4.38.2
+scipy
